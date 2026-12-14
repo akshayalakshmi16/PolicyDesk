@@ -16,6 +16,7 @@ Read docs/PRD.md and docs/architecture.md before changing code. Plan first; wait
 ## Quality
 Before saying a task is done, run and report real results:
 ruff check . && ruff format --check . && mypy && python -m pytest && python -m scripts.evaluate && python -m scripts.trace_matrix
+- Every bug fix or behavior change must include a regression test that fails without the fix and passes with it.
 
 ## Approval needed
 New dependency, database migration, change to access rules, prompt change, deployment, deleting data.
